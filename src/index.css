@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background: #f0eee9;
+}
+body {
+  margin: 0;
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: #0f172a;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* canonical small caps for labels */
+.label {
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #94a3b8;
+}
+.num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* dense table */
+.tbl {
+  font-size: 13px;
+}
+.tbl th {
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #64748b;
+  background: #f8fafc;
+}
+.tbl th,
+.tbl td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+.tbl tbody tr:hover {
+  background: #faf4fc;
+}
+
+/* striped placeholder for imagery */
+.stripes {
+  background: repeating-linear-gradient(
+    135deg,
+    #f8fafc 0 6px,
+    #eef2f7 6px 12px
+  );
+}
+
+.noscroll::-webkit-scrollbar {
+  display: none;
+}
+.noscroll {
+  scrollbar-width: none;
+}
+
+.ph {
+  background: repeating-linear-gradient(
+    135deg,
+    #f8fafc 0 8px,
+    #f1f5f9 8px 16px
+  );
+  color: #94a3b8;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+}
+
+/* subtle gold gradient for premium accents */
+.gold-grad {
+  background: linear-gradient(135deg, #e5cb91 0%, #c9a961 50%, #a58841 100%);
+}
+.gold-fg {
+  color: #7c6630;
+}
+.gold-border {
+  border-color: #d4b477;
+}
+
+/* purple gradient for login splash */
+.brand-grad {
+  background: linear-gradient(155deg, #441855 0%, #571e6c 30%, #6b2585 60%, #82399f 100%);
+}
+
+/* shimmer for loading states */
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+.shimmer {
+  background: linear-gradient(90deg, #f1f5f9 0%, #e2e8f0 50%, #f1f5f9 100%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+/* command-K hint */
+kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border: 1px solid #e2e8f0;
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: #fff;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: #64748b;
+}
